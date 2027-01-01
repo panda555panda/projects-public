@@ -1,4 +1,4 @@
-# CorrectEngilshPronounce
+# CorrectEnglishPronounce
 App to display realtime English pronounce from mic input
 
 
@@ -14,7 +14,7 @@ App to display realtime English pronounce from mic input
 ### 動かし方
 
 - Mac / PC：`index.html` をChromeで開き、「マイクを開始」を押す。
-- iPhone / iPad：GitHub Pages の https://panda555panda.github.io/CorrectEngilshPronounce/ をSafariで開く（mainの内容が表示される）。
+- iPhone / iPad：GitHub Pages の https://panda555panda.github.io/projects-public/CorrectEnglishPronounce/ をSafariで開く（mainの内容が表示される）。
 - テスト：`node --test`（Node.js 22）
 - 1ファイルにまとめる：`node scripts/bundle.js`
 
